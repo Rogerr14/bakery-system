@@ -1,0 +1,103 @@
+
+.login{
+    display: flex;
+    /* justify-content: space-between; */
+}
+
+.image-banner{
+    padding: 0;
+    margin: 0;
+      flex: 1;
+}
+
+.image-banner img{
+   width: 100%;
+   /* flex: 1; */
+    height: 100vh;
+    object-fit: cover;
+}
+.form-auth{
+    background-color: #e0afa0;
+    /* border-radius: 10px; */
+    color: #000;
+    flex: 1;
+    align-content: center;
+    padding: 10px;
+
+    
+}
+
+
+.form-login{
+    display: flex;
+    flex-direction: column;
+    padding: 30px 0 30px 0;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.title{
+    text-align: center;
+    font-weight: 800;
+    font-size: 2em;
+    font-family: cursive;
+    color: #284b63;
+}
+
+.logo-descrp{
+    text-align: center;
+    padding: 10px 0 10px 0;
+    font-family: monospace;
+    background: #caf0f8 ;
+    border-radius: 20px;
+}
+.form-login input{
+    color: #212529;
+    background: #f0ead2 ;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: .9em;
+    font-weight: 600;
+}
+
+.form-login input::placeholder{
+    color:#212529;
+}
+
+.form-login input:active, input:focus-visible{
+    border: none;
+    outline: none;
+}
+
+.button-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 10%;
+    
+}
+
+.button-form :first-child{
+    border: 2px solid  transparent;
+    border-radius: 10px;
+    padding: 10px 40px;
+    background-color: #22333b;
+    color: white;
+    font-weight: 700;
+
+}
+
+
+.button-form :last-child{
+    background: none;
+    color:#212529;
+    font-size: .8em;
+    text-decoration: underline;
+    border: none;
+    font-weight: 700;
+    color: #22333b;
+
+}
